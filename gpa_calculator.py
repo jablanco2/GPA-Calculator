@@ -42,7 +42,7 @@
 #
 # 2. Explain two important functions in your program.
 #
-# calculate_gpa(courses) converts each grade into points and calculates a GPA weighed with the amount of credits. It skips grades that don't count towards the GPA. load_semesters(path) reads saved courses and validates them. It lets students keep a list of their courses between runs and catches invalid data before it is used.
+# calculate_gpa(courses) converts each grade into points and calculates a GPA weighted by the number of credits. It skips grades that don't count towards the GPA. load_semesters(path) reads saved courses and validates them. It lets students keep a list of their courses between runs and catches invalid data before it is used.
 #
 # 3. What was one problem you encountered while building the project?
 #
